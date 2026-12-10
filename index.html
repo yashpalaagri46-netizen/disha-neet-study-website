@@ -1,0 +1,318 @@
+
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d1b">
+  <title>DISHA — NEET Learning Universe</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+</head>
+<body>
+<div class="app-shell">
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home">
+      <span class="brand-mark">D</span>
+      <span><b>DISHA</b><small>NEET LEARNING UNIVERSE</small></span>
+    </a>
+
+    <nav id="mainNav">
+      <a class="nav-link active" href="#home">⌂ <span>Dashboard</span></a>
+      <a class="nav-link" href="#subjects">▦ <span>Subjects</span></a>
+      <a class="nav-link" href="#coaching">▤ <span>Coaching Hub</span></a>
+      <a class="nav-link" href="#lab">✧ <span>3D Science Lab</span></a>
+      <a class="nav-link" href="#practice">✓ <span>Practice & Tests</span></a>
+      <a class="nav-link" href="#resources">▣ <span>Study Resources</span></a>
+      <a class="nav-link" href="#khushi">✿ <span>Khushi AI</span></a>
+      <a class="nav-link" href="#themes">◐ <span>Theme Gallery</span></a>
+      <a class="nav-link" href="#settings">⚙ <span>Settings</span></a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="mini-profile">
+        <div class="avatar">D</div>
+        <div><b>DISHA Student</b><small>NEET Aspirant</small></div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn mobile-menu" id="menuBtn">☰</button>
+      <div class="crumb">Learning space <span>/</span> <b id="pageName">Dashboard</b></div>
+      <div class="top-actions">
+        <span class="live-dot"></span>
+        <span class="top-label">Your NEET journey</span>
+        <button class="icon-btn" id="themeQuick">◐</button>
+      </div>
+    </header>
+
+    <!-- HOME DASHBOARD -->
+    <section class="page active-page" id="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">YOUR FUTURE STARTS HERE</div>
+          <h1>Dream. Learn.<br><em>Become a Doctor.</em></h1>
+          <p>एक दिशा, अनगिनत संभावनाएँ। अपनी NEET तैयारी को एक नए स्तर पर ले जाएँ।</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#subjects">Start Learning ↗</a>
+            <a class="btn ghost" href="#lab">Explore 3D Lab</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="hero-core">
+            <span>✦</span><b>DISHA</b>
+            <small>LEARN • GROW • ACHIEVE</small>
+          </div>
+          <div class="float-chip chip-one">🧬 Biology</div>
+          <div class="float-chip chip-two">⚛ Physics</div>
+          <div class="float-chip chip-three">🧪 Chemistry</div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div><div class="eyebrow">YOUR OVERVIEW</div><h2>Study Dashboard</h2></div>
+        <span class="subtle">आपकी पढ़ाई, एक जगह</span>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card"><span class="stat-icon cyan">◷</span><small>Study time</small><strong>00h 00m</strong><span class="muted">आज का समय यहाँ दिखेगा</span></article>
+        <article class="stat-card"><span class="stat-icon violet">✓</span><small>Questions practiced</small><strong>0</strong><span class="muted">Practice शुरू करें</span></article>
+        <article class="stat-card"><span class="stat-icon orange">◎</span><small>Mock tests</small><strong>0</strong><span class="muted">आपकी टेस्ट प्रगति</span></article>
+        <article class="stat-card"><span class="stat-icon green">✦</span><small>Learning streak</small><strong>0 days</strong><span class="muted">रोज़ अभ्यास करें</span></article>
+      </div>
+
+      <div class="section-heading">
+        <div><div class="eyebrow">QUICK ACCESS</div><h2>Explore DISHA</h2></div>
+      </div>
+
+      <div class="feature-grid">
+        <a class="feature-card" href="#subjects"><span class="feature-icon cyan">▦</span><b>Subjects</b><small>Biology • Physics • Chemistry</small></a>
+        <a class="feature-card" href="#lab"><span class="feature-icon violet">✧</span><b>3D Science Lab</b><small>Explore interactive science</small></a>
+        <a class="feature-card" href="#practice"><span class="feature-icon orange">✓</span><b>Practice Zone</b><small>Quiz • CBT • Mock Test</small></a>
+        <a class="feature-card" href="#khushi"><span class="feature-icon pink">✿</span><b>Khushi AI</b><small>Your study companion</small></a>
+      </div>
+    </section>
+
+    <!-- SUBJECTS -->
+    <section class="page" id="subjects">
+      <div class="page-intro">
+        <div class="eyebrow">NEET PREPARATION</div>
+        <h1>Choose your subject</h1>
+        <p>हर विषय के लिए अलग learning space.</p>
+      </div>
+      <div class="subject-grid">
+        <article class="subject-card biology">
+          <div class="subject-art">🧬</div>
+          <div class="eyebrow">01 / LIFE SCIENCE</div>
+          <h2>Biology</h2>
+          <p>Botany, Zoology, NCERT और PYQ अभ्यास।</p>
+          <a href="#resources" class="text-link">Explore Biology →</a>
+        </article>
+        <article class="subject-card physics">
+          <div class="subject-art">⚛</div>
+          <div class="eyebrow">02 / NATURAL SCIENCE</div>
+          <h2>Physics</h2>
+          <p>Concepts, formulas, numericals और models।</p>
+          <a href="#resources" class="text-link">Explore Physics →</a>
+        </article>
+        <article class="subject-card chemistry">
+          <div class="subject-art">🧪</div>
+          <div class="eyebrow">03 / MATTER & REACTIONS</div>
+          <h2>Chemistry</h2>
+          <p>Physical, Organic और Inorganic Chemistry।</p>
+          <a href="#resources" class="text-link">Explore Chemistry →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- COACHING HUB -->
+    <section class="page" id="coaching">
+      <div class="page-intro">
+        <div class="eyebrow">LEARNING PARTNERS</div>
+        <h1>Coaching Hub</h1>
+        <p>हर प्लेटफॉर्म का अलग कार्ड।</p>
+      </div>
+      <div class="toolbar">
+        <input id="coachingSearch" placeholder="Coaching खोजें...">
+        <button class="btn primary" id="addWebsiteBtn">＋ Add Website</button>
+      </div>
+      <div class="coaching-grid" id="coachingGrid"></div>
+      <p class="notice">कुछ बाहरी वेबसाइटें DISHA के अंदर खुलने की अनुमति नहीं देतीं।</p>
+    </section>
+
+    <!-- 3D SCIENCE LAB -->
+    <section class="page" id="lab">
+      <div class="page-intro">
+        <div class="eyebrow">INTERACTIVE LEARNING</div>
+        <h1>3D Science Lab</h1>
+        <p>डेमो 3D विज़ुअल्स। वास्तविक मॉडल अलग से जोड़े जाएँगे।</p>
+      </div>
+      <div class="lab-layout">
+        <div class="viewer-card">
+          <div class="viewer-top">
+            <b id="modelTitle">Atom Explorer</b><span class="pill">3D DEMO</span>
+          </div>
+          <div id="threeViewer" class="three-viewer">
+            <div class="viewer-fallback">3D दृश्य लोड हो रहा है…</div>
+          </div>
+          <div class="viewer-controls">
+            <button class="btn small" id="rotateBtn">⟳ Rotate</button>
+            <button class="btn small" id="resetViewBtn">Reset view</button>
+          </div>
+        </div>
+        <div class="model-list" id="modelList"></div>
+      </div>
+      <div class="section-heading"><div><div class="eyebrow">BIOLOGY EXPLORER</div><h2>Human body systems</h2></div></div>
+      <div class="model-grid" id="anatomyGrid"></div>
+    </section>
+
+    <!-- PRACTICE -->
+    <section class="page" id="practice">
+      <div class="page-intro">
+        <div class="eyebrow">TEST YOUR KNOWLEDGE</div>
+        <h1>Practice & Tests</h1>
+        <p>अभी sample demo questions हैं।</p>
+      </div>
+      <div class="practice-grid">
+        <article class="practice-card"><span class="feature-icon cyan">▣</span><h3>NCERT Line-by-Line</h3><p>Chapter-wise NCERT practice area.</p><button class="btn small" data-demo="NCERT practice">Open</button></article>
+        <article class="practice-card"><span class="feature-icon violet">⌕</span><h3>NEET PYQ</h3><p>Previous year question resource.</p><a class="btn small" href="https://cdn.edportal.in/pub-files/__static-page-code-assets/wx8/698aeabc-9d24-49bb-b15d-f1340eeddb3d/pyqroot-biology.html#" target="_blank" rel="noopener">Open Biology PYQ</a></article>
+        <article class="practice-card"><span class="feature-icon orange">✓</span><h3>CBT Test Mode</h3><p>Computer-based test interface demo.</p><button class="btn small" data-demo="CBT test">Start</button></article>
+        <article class="practice-card"><span class="feature-icon green">◎</span><h3>Mock Test</h3><p>Full-length test setup placeholder.</p><button class="btn small" data-demo="Mock test">Start</button></article>
+        <article class="practice-card"><span class="feature-icon pink">✦</span><h3>Daily Quiz</h3><p>Sample question with instant answer.</p><button class="btn small" id="quizBtn">Take sample quiz</button></article>
+        <article class="practice-card"><span class="feature-icon cyan">▤</span><h3>Chapter Question Bank</h3><p>100–300 questions per chapter target.</p><button class="btn small" data-demo="Question bank">Browse</button></article>
+      </div>
+      <div class="quiz-box hidden" id="quizBox">
+        <b>Sample Biology Question</b>
+        <p>Which organelle is known as the powerhouse of the cell?</p>
+        <div class="quiz-options">
+          <button data-answer="wrong">Ribosome</button>
+          <button data-answer="correct">Mitochondrion</button>
+          <button data-answer="wrong">Golgi apparatus</button>
+        </div>
+        <p id="quizFeedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- RESOURCES -->
+    <section class="page" id="resources">
+      <div class="page-intro">
+        <div class="eyebrow">REFERENCE LIBRARY</div>
+        <h1>Study Resources</h1>
+        <p>Periodic table, notes, formulas और reference tools.</p>
+      </div>
+      <div class="resource-grid">
+        <article class="resource-card">
+          <span class="resource-emoji">⚗️</span><h3>Interactive Periodic Table</h3>
+          <p>आपका दिया हुआ reference link.</p>
+          <a class="btn small" href="https://uvstudyxperiodictable.netlify.app/codexstudys.cc.cd/table/periodic-table.html" target="_blank" rel="noopener">Open Reference</a>
+        </article>
+        <article class="resource-card">
+          <span class="resource-emoji">🔊</span><h3>Heart Sounds</h3>
+          <p>S1/S2 learning resource.</p>
+          <a class="btn small" href="https://aarambhstudy.in/models/heart-sounds" target="_blank" rel="noopener">Open Heart Sounds</a>
+        </article>
+        <article class="resource-card">
+          <span class="resource-emoji">📒</span><h3>Smart Notes</h3>
+          <p>Subject-wise notes workspace.</p>
+          <button class="btn small" data-demo="Smart Notes">Open</button>
+        </article>
+        <article class="resource-card">
+          <span class="resource-emoji">∑</span><h3>Formula Library</h3>
+          <p>Physics और Chemistry formulas.</p>
+          <button class="btn small" data-demo="Formula Library">Open</button>
+        </article>
+      </div>
+      <div class="section-heading"><div><div class="eyebrow">QUICK LINKS</div><h2>Resource categories</h2></div></div>
+      <div class="tag-cloud">
+        <span>Biology Notes</span><span>Physics Formulae</span><span>Chemistry Reactions</span>
+        <span>NCERT PDFs</span><span>Revision Sheets</span><span>Flashcards</span>
+        <span>Video Lectures</span><span>Study Timetable</span>
+      </div>
+    </section>
+
+    <!-- KHUSHI AI -->
+    <section class="page" id="khushi">
+      <div class="page-intro">
+        <div class="eyebrow">YOUR LEARNING COMPANION</div>
+        <h1>Meet Khushi AI</h1>
+        <p>NEET concepts समझने और study planning के लिए AI interface.</p>
+      </div>
+      <div class="chat-card">
+        <div class="chat-head">
+          <div class="khushi-avatar">✿</div>
+          <div><b>Khushi AI</b><small>DISHA Study Assistant</small></div>
+          <span class="pill">DEMO</span>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+          <div class="bubble bot">नमस्ते! मैं Khushi हूँ। आज किस विषय की पढ़ाई में मदद चाहिए?</div>
+        </div>
+        <form id="chatForm" class="chat-form">
+          <input id="chatInput" placeholder="अपना सवाल लिखें..." autocomplete="off">
+          <button class="btn primary" type="submit">Send ↗</button>
+        </form>
+        <p class="notice">वास्तविक AI के लिए सुरक्षित server-side API configuration आवश्यक है। API key को frontend में न रखें।</p>
+      </div>
+    </section>
+
+    <!-- THEMES -->
+    <section class="page" id="themes">
+      <div class="page-intro">
+        <div class="eyebrow">MAKE IT YOURS</div>
+        <h1>Theme Gallery</h1>
+        <p>35 अलग-अलग visual themes में से चुनें।</p>
+      </div>
+      <div class="toolbar">
+        <input id="themeSearch" placeholder="Theme खोजें...">
+        <button class="btn ghost" id="resetTheme">Reset default</button>
+      </div>
+      <div class="theme-grid" id="themeGrid"></div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section class="page" id="settings">
+      <div class="page-intro">
+        <div class="eyebrow">PREFERENCES</div>
+        <h1>Settings</h1>
+        <p>अपनी DISHA learning space सेट करें।</p>
+      </div>
+      <div class="settings-card">
+        <h3>Appearance</h3>
+        <p>Theme Gallery से पूरा रंग और visual style बदलें।</p>
+        <a class="btn primary" href="#themes">Open Theme Gallery</a>
+        <hr>
+        <h3>Website management</h3>
+        <p>Coaching Hub में Add Website से नए links जोड़ें।</p>
+        <a class="btn ghost" href="#coaching">Manage Coaching Websites</a>
+      </div>
+    </section>
+
+    <footer>© 2026 DISHA NEET Learning Universe <span>Learn • Grow • Achieve</span></footer>
+  </main>
+</div>
+
+<!-- ADD WEBSITE POPUP -->
+<div class="modal hidden" id="websiteModal" role="dialog" aria-modal="true">
+  <div class="modal-panel">
+    <button class="modal-close" id="closeModal">×</button>
+    <h2 id="modalTitle">Add Website</h2>
+    <form id="websiteForm">
+      <label>Website name<input id="websiteName" required placeholder="Website name"></label>
+      <label>Website URL<input id="websiteUrl" type="url" required placeholder="https://example.com"></label>
+      <label>Category<input id="websiteCategory" placeholder="Coaching / Notes / Other"></label>
+      <div class="modal-actions">
+        <button type="button" class="btn ghost" id="cancelModal">Cancel</button>
+        <button class="btn primary" type="submit">Save Website</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
